@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" /></a>
-  <img alt="Public preview in preparation" src="https://img.shields.io/badge/preview-0.0.1-cfcfcf?style=flat-square" />
+  <img alt="Public previews available" src="https://img.shields.io/badge/preview-available-cfcfcf?style=flat-square" />
   <a href="https://docleus.io"><img alt="Online documentation" src="https://img.shields.io/badge/docs-docleus.io-111111?style=flat-square" /></a>
 </p>
 
@@ -50,10 +50,9 @@ jobs:
 
 The caller's exact revision is retained. `core-ref` and `siblings-ref` default
 to `main`; maintainers can select reviewed commits or release tags when
-validating another compatibility target. Release tags are not assumed to exist
-before the first release. All sibling repositories must be available publicly
-for the read-only checkout flow; private repositories need a separately
-approved authentication setup. Publish this workflow before enabling callers.
+validating another compatibility target. All sibling repositories are public
+for the read-only checkout flow. Private repositories need a separately
+approved authentication setup.
 
 Core and plugin checks include typecheck, lint, formatting, dependency
 boundaries, licenses, and unit/in-process integration tests. The distribution's
@@ -62,8 +61,8 @@ acceptance are separate release gates, not implied by a green CI job.
 
 No workflow commits, tags, pushes, publishes packages, or uploads images.
 Review and pin the reusable workflow and action refs to approved immutable
-commits before the final release freeze. The first hosted run is still required
-before treating CI as verified.
+commits for the release source set. Verify the exact merged revisions and their
+hosted runs before tagging.
 
 ## Community files
 

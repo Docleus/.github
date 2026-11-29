@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Docleus/.github/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" /></a>
-  <img alt="Public preview in preparation" src="https://img.shields.io/badge/preview-0.0.1-cfcfcf?style=flat-square" />
+  <img alt="Public previews available" src="https://img.shields.io/badge/preview-available-cfcfcf?style=flat-square" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square" />
   <a href="https://docleus.io"><img alt="Online documentation" src="https://img.shields.io/badge/docs-docleus.io-111111?style=flat-square" /></a>
 </p>
@@ -42,6 +42,7 @@ the platform through the same public TypeScript SDK used by official plugins.
 - [Build your first plugin](https://github.com/Docleus/docleus-plugin-template)
 - [Contributing](https://github.com/Docleus/.github/blob/main/CONTRIBUTING.md)
 
-The first public preview, `0.0.1`, is in preparation. SDK extension points are
-experimental before 1.0. Packages are currently built from side-by-side source
-checkouts rather than installed from npm. Every repository is MIT licensed.
+Public previews and deployment artifacts are available from the
+[distribution releases](https://github.com/Docleus/docleus/releases). SDK extension
+points remain experimental before 1.0. Packages are private and built from
+side-by-side source checkouts. Every repository is MIT licensed.
